@@ -8,6 +8,7 @@ import { FeaturedAuthors } from "@/components/featured-authors"
 import { Testimonials } from "@/components/testimonials"
 import { Newsletter } from "@/components/newsletter"
 import { Footer } from "@/components/footer"
+import WhatsAppButton from "@/components/ui/whatsAppButton"
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
       <FeaturedAuthors />
       <Testimonials />
       <Newsletter />
+      <WhatsAppButton/>
       <Footer />
     </main>
   )
